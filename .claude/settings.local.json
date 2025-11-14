@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install @mui/material @emotion/react @emotion/styled @mui/icons-material)",
+      "Bash(npm install -D tailwindcss postcss autoprefixer)",
+      "Bash(npx tailwindcss init -p)",
+      "Bash(npm install react-router-dom recharts)",
+      "Bash(del srcApp.css)",
+      "Bash(del srccomponentsProductCard.jsx)",
+      "Bash(del srccomponentsCart.jsx)",
+      "Bash(npm run dev)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
